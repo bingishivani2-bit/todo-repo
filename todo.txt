@@ -1,1 +1,3 @@
 my todo List
+- Learn Git
+- Learn GitHub
